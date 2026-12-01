@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Stop the development server with **Ctrl+C**. No database, API keys, or enviroment variables are required.
+Open [http://localhost:3000](http://localhost:3000). Stop the development server with **Ctrl+C**. No database, API keys, or environment variables are required.
 
 | Command | What it does |
 | --- | --- |
