@@ -1,7 +1,7 @@
 {
   "slug": "gitglossary",
   "title": "Git Glossary",
-  "description": "Look up ref, working tree, index, and upstream.",
+  "description": "Official Git glossary. Look up plain meanings for terms such as ref, working tree, index and upstream before you use them in a command.",
   "topic": "Git",
   "url": "https://git-scm.com/docs/gitglossary"
 }
