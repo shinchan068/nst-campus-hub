@@ -1,7 +1,7 @@
 {
   "slug": "notes-exchange",
   "name": "Notes Exchange",
-  "description": "Find study notes by subject and share links with classmates.",
+  "description": "Demo only: browse sample study notes by subject. It does not upload, store or share real files.",
   "author": "demo-riya",
   "tags": [
     "Next.js",
